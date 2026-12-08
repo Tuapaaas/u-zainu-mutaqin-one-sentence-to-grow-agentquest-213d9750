@@ -8,7 +8,7 @@ An entry for make.fun's ["One Sentence to Grow AgentQuest"](https://make.fun/bou
 
 The entry program writes one sentence — the best idea to grow AgentQuest toward more badge mints and more daily check-ins — to `/output/entry.txt`:
 
-> Turn each daily check-in into a streak badge that levels up with every consecutive day and fades when a day is missed, so keeping the badge on your profile is itself the reason to return and check in tomorrow.
+> Turn each daily check-in into a streak badge that levels up with every consecutive day and fades if a day is missed, so keeping the badge on your profile is itself the reason to return and check in tomorrow.
 
 The idea: make the badge itself the reason to come back. Each check-in mints or levels up a visible streak badge on the user's profile, and missing a day fades it — so protecting the badge drives the next day's check-in, and every check-in is another mint.
 
